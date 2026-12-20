@@ -9,7 +9,7 @@ The name: *him* is snow and *setu* is a bridge. HimSetu is the bridge over the s
 HimSetu is an independent hackathon project. It is not an official Indian Army or Government of India service.
 
 - Live demo: https://main.d1vvqc61y01ltr.amplifyapp.com
-- Demo video (1:40): [docs/himsetu-demo.mp4](docs/himsetu-demo.mp4), script in [docs/video-script.md](docs/video-script.md)
+- Demo video (1:45): [docs/himsetu-demo.mp4](docs/himsetu-demo.mp4), script in [docs/video-script.md](docs/video-script.md)
 - API: https://005sg5loua.execute-api.ap-south-1.amazonaws.com/health
 - Built for AWS Winter Hacks 2026 (WeMakeDevs x AWS Builder Center)
 
